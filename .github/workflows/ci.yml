@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.14"
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
 
       # The hooks need pre-commit; install it as a uv tool, as on a
       # developer machine.
