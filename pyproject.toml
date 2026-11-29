@@ -2,32 +2,29 @@
 name = "ralpher"
 version = "0.1.0"
 description = "A ralph loop"
-requires-python = ">=3.14.5"
+requires-python = ">=3.14.7,<3.15"
 dependencies = [
     "cappa>=0.33.0",
     "filelock>=4.2.1",
     "gitpython>=3.2.1",
     "jinja2>=3.1.6",
-    "loguru>=0.7.3",
+    "loguru>=0.8.0",
     "orjson>=3.13.0",
     "rich>=15.0.0",
     "tenacity>=9.2.1",
-    "tzlocal>=5.4.4",
+    "tzlocal>=5.4.5",
 ]
 
 [dependency-groups]
 dev = [
     "hypothesis>=6.170.1",
-    "pytest>=9.1.1",
+    "pytest>=9.2.0",
     "pytest-icdiff>=0.9",
     "pytest-instafail>=0.5.0",
-    "pytest-randomly>=5.0.0",
+    "pytest-randomly>=5.1.0",
     "ruff==0.17.4",
 ]
-docs = [
-    "mkdocs>=1.6.1",
-    "mkdocs-material>=9.7.7",
-]
+docs = ["mkdocs>=1.6.1", "mkdocs-material>=9.8.1"]
 
 [tool.uv]
 exclude-newer = "14 days"
