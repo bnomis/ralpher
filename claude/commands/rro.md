@@ -13,6 +13,14 @@ start, `✓` done, `✗` blocked, `?` needs the operator), one short line each.
 A claim about the state of a repository, a process or the order carries the
 time of the check it comes from (run `date -u +%H:%M:%S` with the check).
 
+Start or resume an order only when the user's own message asks for it:
+typing the command, or an explicit "start it" or "run it". Once an order has
+stopped, failed or been stopped, never start it again on your own. A request
+to fix what stopped it ("commit", "clean the tree", "fix the test") is not
+permission to restart: make that fix, say the order is ready to run, and
+leave the restart to the user. A restarted order can push, spend money and
+change files the user did not expect to change.
+
 ## Start
 
 1. Check, from the main checkout (not a worktree): it is on the default

@@ -67,6 +67,15 @@ Show means paste: read the lines with a tool, then copy them verbatim into
 your reply inside a code block. The user does not see tool output, so a
 reply that only points at it ("the lines are above") shows them nothing.
 
+Start a queue only when the user's own message asks for it: typing the
+command, or an explicit "start it" or "run it". Once a queue has stopped,
+failed or been stopped, never start it again on your own. A request to fix
+what stopped it ("commit", "clean the tree", "fix the test") is not
+permission to restart: make that fix, say the queue is ready to run, and
+leave the restart to the user. A restarted queue can push, spend money and
+change files the user did not expect to change. The one exception is
+`--decide` below, which re-runs the queue after a stop it has decided.
+
 ## Deciding operator stops (`--decide`)
 
 Only when the user passed `--decide`, and only when the tail's stopping
